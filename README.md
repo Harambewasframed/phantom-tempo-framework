@@ -24,6 +24,7 @@ https://github.com/Harambewasframed/phantom-tempo-framework/releases/tag/v0.2-pu
 - [Case Study 001: JADEPUFFER](case-studies/001-jadepuffer.md)
 - [Case Study 002: GTG-1002](case-studies/002-gtg-1002.md)
 - [Case Study 003: Unit 42 AI-Assisted Intrusion](case-studies/003-unit42-ai-assisted-intrusion.md)
+- [Case Study 004: CAIRN — AI-Driven Intrusion Campaign](case-studies/004-cairn.md)
 
 ## Use
 
