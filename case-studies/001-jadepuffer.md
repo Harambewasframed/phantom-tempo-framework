@@ -2,7 +2,7 @@
 
 ## Source
 
-Sysdig Threat Research Team, "JADEPUFFER: Agentic ransomware for automated database extortion"  
+Sysdig Threat Research Team, "JADEPUFFER: Agentic ransomware for automated database extortion"
 https://www.sysdig.com/blog/jadepuffer-agentic-ransomware-for-automated-database-extortion
 
 ## PHANTOM TEMPO relevance
@@ -18,7 +18,7 @@ The most important PHANTOM TEMPO feature is the documented failure-to-correction
 | PT ID | Pattern | Why it applies |
 |---|---|---|
 | PT-B1001 | Accelerated Failure Correction | A failed login was followed by a specific corrective payload within 31 seconds. |
-| PT-B1002 | Parallel Hypothesis Testing | The agent tested multiple possible failure causes in close succession. |
+| PT-B1002 | Parallel Hypothesis Testing | Sysdig reported parallel diagnosis of multiple possible failure causes within the 31-second correction window; exact concurrency overlap is not quantified. |
 | PT-B1003 | Rapid Target Fan-Out | The operation enumerated hosts, services, secrets, buckets, databases, and configuration stores. |
 | PT-B1004 | Cross-Domain Operational Continuity | Activity moved coherently from Langflow initial access to object storage, database, Nacos, persistence, and destruction. |
 | PT-B1005 | Compressed Execute-Validate-Adjust Loop | Multiple actions show execute, observe, adjust, and retry behavior at machine speed. |

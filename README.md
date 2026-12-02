@@ -4,18 +4,16 @@ PHANTOM TEMPO™ is a cybersecurity framework for detecting machine-speed advers
 
 ## Current release
 
-**Version:** v0.2 Public Draft  
+**Version:** v0.2.1 Public Draft  
 **Status:** Request for Comment  
 **Author:** Earl Lumpkins  
 **Website:** https://phantomtempo.com
 
 ## Download
 
-The framework PDF is included in this repository:
+[PHANTOM_TEMPO_Framework_v0.2.1_Public_Draft.pdf](PHANTOM_TEMPO_Framework_v0.2.1_Public_Draft.pdf)
 
-`PHANTOM_TEMPO_Framework_v0.2_Public_Draft.pdf`
-
-Release page:
+Previous release:
 
 https://github.com/Harambewasframed/phantom-tempo-framework/releases/tag/v0.2-public-draft
 

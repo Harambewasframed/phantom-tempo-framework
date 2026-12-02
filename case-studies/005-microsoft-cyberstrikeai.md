@@ -25,12 +25,12 @@ This directly aligns with the PHANTOM TEMPO premise that the timing and behavior
 | PT-B1004 | Cross-Domain Operational Continuity | The operation maintained continuity across application execution, databases, adjacent hosts, and communications infrastructure. | Strong |
 | PT-B1005 | Compressed Execute-Validate-Adjust Loop | Microsoft documented repeated result-dependent adjustments across multiple operational objectives. See Table 1. | Strong for iteration; individual loop timings limited |
 | PT-B1006 | Adaptive Tool or Parser Substitution | Discovery parsing and custom tooling were modified in response to environmental feedback. See Table 1 and Figure 2. | Strong |
-| PT-B1007 | Credential-Resource Pivot Compression | Application-derived credentials enabled access to subscriber data within the seven-minute observation window. | Strong |
+| PT-B1007 | Credential-Resource Pivot Compression | Application-derived credentials enabled access to subscriber data within the seven-minute observation window. | Strong for sequence; exact pivot latency not established |
 | PT-B1010 | Sustained High-Order Orchestration | Collection, lateral expansion, and communications activity overlapped across multiple systems. | Strong for orchestration; autonomy unconfirmed |
 
 ### Secondary or conditional mappings
 
-**PT-B1002 — Parallel Hypothesis Testing:** Concurrent operational activity is documented, but competing hypotheses being tested simultaneously are not independently established.
+**PT-B1002 — Parallel Hypothesis Testing:** Concurrent operational activity is documented, but competing explanations or paths tested concurrently or in rapid interleaving are not independently established.
 
 **PT-B1009 — Defensive Feedback Evasion:** Successful adaptation to communications restrictions supports evaluation of this indicator. Definitive classification requires confirmation that the restriction represented a defensive control.
 
