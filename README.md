@@ -1,29 +1,69 @@
 # PHANTOM TEMPO™
 
-PHANTOM TEMPO™ is a cybersecurity framework for detecting machine-speed adversary behavior, agentic instability, hallucination residue, state-telemetry divergence, and objective drift.
+**THE SPEED BECOMES THE INDICATOR OF ATTACK.**
 
-## Current release
+PHANTOM TEMPO™ is a vendor-neutral cybersecurity framework for detecting machine-speed adversary behavior, agentic instability, hallucination residue, state-telemetry divergence, and objective drift.
 
-**Version:** v0.2.1 Public Draft  
+The framework also addresses sustained adversarial pressure, defensive attrition, defensive saturation, and organizational endurance in the presence of persistent, adaptive adversaries.
+
+> **The absence of compromise does not constitute the absence of adversarial success.**
+
+## Current Release
+
+**Version:** v0.3 Public Draft  
+**Release Date:** December 3, 2026  
 **Status:** Request for Comment  
 **Author:** Earl Lumpkins  
 **Website:** https://phantomtempo.com
 
 ## Download
 
-[PHANTOM_TEMPO_Framework_v0.2.1_Public_Draft.pdf](PHANTOM_TEMPO_Framework_v0.2.1_Public_Draft.pdf)
+[PHANTOM_TEMPO_Framework_v0.3_Public_Draft.pdf](PHANTOM_TEMPO_Framework_v0.3_Public_Draft.pdf)
 
-Previous release:
+## What's New in v0.3
 
-https://github.com/Harambewasframed/phantom-tempo-framework/releases/tag/v0.2-public-draft
+- Sustained adversarial pressure
+- Defensive attrition
+- Defensive saturation
+- Defensive endurance
+- Cyber siege characterization
+- Experimental Defensive Pressure Ratio (DPR)
+- Extended defensive telemetry requirements
+- Sustained-pressure assessment methodology
+- Expanded response guidance and research questions
 
-## Case studies
+Version 0.3 preserves the existing tempo dimensions, analytical axes, scoring methodology, and behavioral identifiers.
+
+Defensive attrition is assessed independently of adversary detection confidence and the Phantom Tempo Score.
+
+## Core Tempo Dimensions
+
+- PT-D1 — Velocity
+- PT-D2 — Parallelism
+- PT-D3 — Adaptation
+- PT-D4 — Coordination
+- PT-D5 — Decision-Cycle Compression
+
+## Previous Releases
+
+- [v0.2.1 Public Draft](PHANTOM_TEMPO_Framework_v0.2.1_Public_Draft.pdf)
+- [v0.2 Public Draft](https://github.com/Harambewasframed/phantom-tempo-framework/releases/tag/v0.2-public-draft)
+
+## Case Studies
 
 - [Case Study 001: JADEPUFFER](case-studies/001-jadepuffer.md)
 - [Case Study 002: GTG-1002](case-studies/002-gtg-1002.md)
 - [Case Study 003: Unit 42 AI-Assisted Intrusion](case-studies/003-unit42-ai-assisted-intrusion.md)
 - [Case Study 004: CAIRN — AI-Driven Intrusion Campaign](case-studies/004-cairn.md)
 - [Case Study 005: Microsoft CyberStrikeAI](case-studies/005-microsoft-cyberstrikeai.md)
+
+## Research and Validation
+
+PHANTOM TEMPO™ is an evolving public framework intended to support defensive security research, detection engineering, security architecture, threat intelligence, incident response, and security control evaluation.
+
+Experimental scoring models, measurements, and thresholds remain subject to empirical validation.
+
+The framework does not claim that attack velocity alone establishes artificial intelligence involvement.
 
 ## Use
 
@@ -42,3 +82,9 @@ Technical feedback is welcome during the public draft period.
 Submit feedback through GitHub Issues:
 
 https://github.com/Harambewasframed/phantom-tempo-framework/issues
+
+---
+
+PHANTOM TEMPO™ | https://phantomtempo.com
+
+Copyright © 2026 Earl Lumpkins.
