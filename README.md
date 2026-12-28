@@ -8,17 +8,27 @@ The framework also addresses sustained adversarial pressure, defensive attrition
 
 > **The absence of compromise does not constitute the absence of adversarial success.**
 
-## Current Release
+## v0.4.0 Public Draft — Collective Tempo
 
-**Version:** v0.3 Public Draft  
-**Release Date:** December 3, 2026  
+**Request for Comment.** This draft adds collective scope across evidence-linked entities, preserving the five tempo dimensions, three analytical axes, scoring, confidence and Section 25 defensive impact. Speed, volume and coordination alone do not establish AI involvement or maliciousness.
+
+- [Integrated public draft PDF](PHANTOM_TEMPO_Framework_v0.4.0_Public_Draft.pdf)
+- [Section 26 amendment](docs/26-collective-tempo.md)
+- [Experimental schema overlay](schema/collective-tempo.experimental.schema.json)
+- [Publication roadmap](docs/PUBLICATION_ROADMAP.md)
+- [Release notes](RELEASE_NOTES_v0.4.0.md)
+
+## Current Published Release
+
+**Version:** v0.4.0 Public Draft  
+**Release Date:** December 28, 2026  
 **Status:** Request for Comment  
 **Author:** Earl Lumpkins  
 **Website:** https://phantomtempo.com
 
 ## Download
 
-[PHANTOM_TEMPO_Framework_v0.3_Public_Draft.pdf](PHANTOM_TEMPO_Framework_v0.3_Public_Draft.pdf)
+[PHANTOM_TEMPO_Framework_v0.4.0_Public_Draft.pdf](PHANTOM_TEMPO_Framework_v0.4.0_Public_Draft.pdf)
 
 ## What's New in v0.3
 
@@ -46,6 +56,8 @@ Defensive attrition is assessed independently of adversary detection confidence 
 
 ## Previous Releases
 
+- [v0.3 Public Draft](PHANTOM_TEMPO_Framework_v0.3_Public_Draft.pdf)
+
 - [v0.2.1 Public Draft](PHANTOM_TEMPO_Framework_v0.2.1_Public_Draft.pdf)
 - [v0.2 Public Draft](https://github.com/Harambewasframed/phantom-tempo-framework/releases/tag/v0.2-public-draft)
 
@@ -56,6 +68,10 @@ Defensive attrition is assessed independently of adversary detection confidence 
 - [Case Study 003: Unit 42 AI-Assisted Intrusion](case-studies/003-unit42-ai-assisted-intrusion.md)
 - [Case Study 004: CAIRN — AI-Driven Intrusion Campaign](case-studies/004-cairn.md)
 - [Case Study 005: Microsoft CyberStrikeAI](case-studies/005-microsoft-cyberstrikeai.md)
+
+- [Case Study 006: ColabFold Agent Collective](case-studies/006-colabfold-agent-collective.md) — benign reference case, not a cyberattack.
+
+[Case study index](case-studies/README.md)
 
 ## Research and Validation
 

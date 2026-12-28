@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.4.0 Public Draft — December 28, 2026
+
+- Add Section 26: Collective Tempo as an analytical scope with optional evidence-linked group records.
+- Add benign ColabFold reference Case 006; preserve 001–005.
+- Preserve existing five dimensions, confidence, scores, three axes, conformance and defensive-impact extension.
+- Add experimental schema, glossary, case index, diagram and validation protocol.
+- No empirically validated thresholds or normative schema release.
+
+## v0.3 Public Draft — December 3, 2026
+
+- Added Section 25 sustained adversarial pressure, defensive attrition, saturation, endurance, cyber siege and experimental DPR.
+- Added optional impact telemetry and record fields, assessment and response guidance; preserved existing scoring and identifiers.
+- Historical entry reconstructed from the published v0.3 PDF and README.
+
 ## v0.2.1 Public Draft — December 2, 2026
 
 Maintenance revision; no new behavioral patterns or changes to the five tempo dimensions or reference scoring weights.

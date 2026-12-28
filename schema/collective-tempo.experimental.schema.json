@@ -1,0 +1,400 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PHANTOM TEMPO v0.4.0 RFC optional collective scope overlay",
+  "description": "Experimental additive overlay, not a complete base record schema. Absence is legacy scope unspecified.",
+  "type": "object",
+  "properties": {
+    "collective_tempo": {
+      "type": "object",
+      "required": [
+        "scope",
+        "method_version",
+        "window",
+        "coverage",
+        "limitations"
+      ],
+      "properties": {
+        "scope": {
+          "enum": [
+            "individual",
+            "collective"
+          ]
+        },
+        "method_version": {
+          "const": "experimental-0.4.0-rc1"
+        },
+        "group_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "membership_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "window": {
+          "type": "object",
+          "required": [
+            "start",
+            "end"
+          ],
+          "properties": {
+            "start": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "end": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          "additionalProperties": false
+        },
+        "members": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "required": [
+              "entity_id",
+              "entity_type",
+              "membership_status",
+              "evidence_refs"
+            ],
+            "properties": {
+              "entity_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "entity_type": {
+                "enum": [
+                  "principal",
+                  "workload",
+                  "process",
+                  "session",
+                  "agent_identity",
+                  "unknown"
+                ]
+              },
+              "membership_status": {
+                "enum": [
+                  "observed",
+                  "inferred",
+                  "unknown"
+                ]
+              },
+              "evidence_refs": {
+                "$ref": "#/$defs/refs"
+              },
+              "membership_confidence": {
+                "enum": [
+                  "low",
+                  "moderate",
+                  "high",
+                  "unknown"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "relationships": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source",
+              "target",
+              "relationship_type",
+              "status",
+              "evidence_refs"
+            ],
+            "properties": {
+              "source": {
+                "type": "string",
+                "minLength": 1
+              },
+              "target": {
+                "type": "string",
+                "minLength": 1
+              },
+              "relationship_type": {
+                "enum": [
+                  "temporal_association",
+                  "communication",
+                  "artifact_lineage",
+                  "workflow_dependency",
+                  "result_response",
+                  "other"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "observed",
+                  "inferred",
+                  "contradicted",
+                  "unknown"
+                ]
+              },
+              "evidence_refs": {
+                "$ref": "#/$defs/refs"
+              },
+              "clock_uncertainty_ms": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "latency_ms": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "required": [
+                  "lower",
+                  "upper"
+                ],
+                "properties": {
+                  "lower": {
+                    "type": "number"
+                  },
+                  "upper": {
+                    "type": "number"
+                  }
+                },
+                "additionalProperties": false
+              },
+              "alternatives": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "relationship_confidence": {
+                "enum": [
+                  "low",
+                  "moderate",
+                  "high",
+                  "unknown"
+                ]
+              },
+              "source_event_ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "target_event_ref": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "objective": {
+          "type": "object",
+          "required": [
+            "status",
+            "evidence_refs"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "documented",
+                "inferred",
+                "unknown",
+                "contradicted"
+              ]
+            },
+            "description": {
+              "type": "string"
+            },
+            "evidence_refs": {
+              "$ref": "#/$defs/refs"
+            },
+            "confidence": {
+              "enum": [
+                "low",
+                "moderate",
+                "high",
+                "unknown"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "baseline_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "coverage": {
+          "type": "object",
+          "required": [
+            "status",
+            "notes"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "adequate",
+                "partial",
+                "unknown"
+              ]
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            },
+            "observed_fraction": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "measurements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "status",
+              "value",
+              "unit",
+              "evidence_refs"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "enum": [
+                  "measured",
+                  "unassessed"
+                ]
+              },
+              "value": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_refs": {
+                "$ref": "#/$defs/refs"
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "status": {
+                      "const": "unassessed"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "value": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "value": {
+                      "type": "number"
+                    },
+                    "evidence_refs": {
+                      "minItems": 1
+                    }
+                  }
+                }
+              }
+            ],
+            "additionalProperties": false
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "clock_quality": {
+          "type": "object",
+          "required": [
+            "status",
+            "notes"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "bounded",
+                "partial",
+                "unknown"
+              ]
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "scope": {
+                "const": "collective"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "group_id",
+              "membership_version",
+              "members",
+              "relationships",
+              "objective",
+              "baseline_ref"
+            ],
+            "properties": {
+              "members": {
+                "minItems": 2
+              },
+              "relationships": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "refs": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}
